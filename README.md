@@ -32,7 +32,7 @@ The App Store listings above are the public record.
 ### Elsewhere
 
 - **Portfolio** — [naim.oudayet.com](https://naim.oudayet.com)
-- **All 43 modules** — [App Store author page](https://apps.odoo.com/apps/modules/browse?author=Naim%20OUDAYET)
+- **All 49 modules** — [App Store author page](https://apps.odoo.com/apps/modules/browse?author=Naim%20OUDAYET)
 - **LinkedIn** — [naim-oudayet](https://www.linkedin.com/in/naim-oudayet/)
 - **Email** — contact@oudayet.com
 
