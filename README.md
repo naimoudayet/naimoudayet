@@ -20,11 +20,11 @@ Source lives here; each is also listed on the Odoo App Store.
 
 | Module | Odoo | App Store |
 | --- | --- | --- |
-| [PDF Preview Before Print](https://github.com/naimoudayet/odoo-pdf-preview-before-print) — preview report PDFs in a dialog before printing or downloading | 16 → 19 | [`no_pdf_preview_print`](https://apps.odoo.com/apps/modules/19.0/no_pdf_preview_print) |
-| [Debug Mode Quick Switcher](https://github.com/naimoudayet/Debug-Mode-Quick-Switcher) — navbar dropdown for Odoo's 5 debug modes, with per-user default and hotkeys | 16 → 19 | [`no_debug_quick_switcher`](https://apps.odoo.com/apps/modules/19.0/no_debug_quick_switcher) |
-| [PDF Password Protection](https://github.com/naimoudayet/PDF-Password-Protection) — encrypt report PDFs with static or dynamic passwords | 16 → 19 | [`no_pdf_password_protection`](https://apps.odoo.com/apps/modules/19.0/no_pdf_password_protection) |
-| [Clear All Filters Button](https://github.com/naimoudayet/Clear-All-Filters) — one click to clear filters, group-bys, and favourites | 16 → 19 | [`no_clear_all_filters`](https://apps.odoo.com/apps/modules/19.0/no_clear_all_filters) |
-| [RFQ Follow-Up Reminder](https://github.com/naimoudayet/Odoo-RFQ-Follow-Up) — escalating email reminders for unanswered requests for quotation | 18 → 19 | [`no_rfq_follow_up`](https://apps.odoo.com/apps/modules/19.0/no_rfq_follow_up) |
+| [PDF Preview Before Print](https://github.com/naimoudayet/odoo-pdf-preview-before-print) — preview report PDFs in a dialog before printing or downloading | 16&nbsp;→&nbsp;19 | [`no_pdf_preview_print`](https://apps.odoo.com/apps/modules/19.0/no_pdf_preview_print) |
+| [Debug Mode Quick Switcher](https://github.com/naimoudayet/Debug-Mode-Quick-Switcher) — navbar dropdown for Odoo's 5 debug modes, with per-user default and hotkeys | 16&nbsp;→&nbsp;19 | [`no_debug_quick_switcher`](https://apps.odoo.com/apps/modules/19.0/no_debug_quick_switcher) |
+| [PDF Password Protection](https://github.com/naimoudayet/PDF-Password-Protection) — encrypt report PDFs with static or dynamic passwords | 16&nbsp;→&nbsp;19 | [`no_pdf_password_protection`](https://apps.odoo.com/apps/modules/19.0/no_pdf_password_protection) |
+| [Clear All Filters Button](https://github.com/naimoudayet/Clear-All-Filters) — one click to clear filters, group-bys, and favourites | 16&nbsp;→&nbsp;19 | [`no_clear_all_filters`](https://apps.odoo.com/apps/modules/19.0/no_clear_all_filters) |
+| [RFQ Follow-Up Reminder](https://github.com/naimoudayet/Odoo-RFQ-Follow-Up) — escalating email reminders for unanswered requests for quotation | 18&nbsp;→&nbsp;19 | [`no_rfq_follow_up`](https://apps.odoo.com/apps/modules/19.0/no_rfq_follow_up) |
 
 Most of my work is client or commercial, so the repositories behind it are private.
 The App Store listings above are the public record.
