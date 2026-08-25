@@ -4,7 +4,7 @@
 migrations across Odoo 13 → 19, and integrate Odoo with the systems around it —
 delivery carriers, EDI portals, payment flows, and messaging gateways.
 
-**43 modules published on the [Odoo App Store](https://apps.odoo.com/apps/modules/browse?author=Naim%20OUDAYET)** — 8 free under LGPL-3, 35 commercial under OPL-1, spanning Odoo 16 → 19.
+**49 modules published on the [Odoo App Store](https://apps.odoo.com/apps/modules/browse?author=Naim%20OUDAYET)** — 9 free under LGPL-3, 40 commercial under OPL-1, spanning Odoo 16 → 19.
 
 ### What I work on
 
