@@ -1,17 +1,17 @@
-## Senior Odoo Developer — Python · OWL 2 · PostgreSQL
+## Senior Odoo Developer — Python · OWL · PostgreSQL
 
 10+ years in software, focused on Odoo. I build custom modules, run version
 migrations across Odoo 13 → 20, and integrate Odoo with the systems around it —
 delivery carriers, EDI portals, payment flows, and messaging gateways.
 
-**50+ modules published on the [Odoo App Store](https://apps.odoo.com/apps/modules/browse?author=Naim%20OUDAYET)** — free under LGPL-3 and commercial under OPL-1, spanning Odoo 16 → 20. Full catalogue: [odoo.oudayet.com](https://odoo.oudayet.com).
+**80+ modules published on the [Odoo App Store](https://apps.odoo.com/apps/modules/browse?author=Naim%20OUDAYET)** — free under LGPL-3 and commercial under OPL-1, spanning Odoo 16 → 20. Full catalogue: [odoo.oudayet.com](https://odoo.oudayet.com).
 
 ### What I work on
 
 - **Custom modules** — extend `sale`, `purchase`, `stock`, `account`, `hr`: computed fields, workflow overrides, and the security layer (groups, `ir.rule`, multi-company access).
-- **Version migrations** — Odoo 13 → 20: schema deltas, deprecated APIs, module porting, data preservation.
+- **Version migrations** — Odoo 13 → 20: schema deltas, deprecated APIs, module porting, data preservation. What breaks from 19 to 20, with the fixes: [my guide](https://naim.oudayet.com/guides/odoo-19-to-20-module-migration/).
 - **Integrations** — REST, XML-RPC, webhooks; carriers and 3PL platforms, government EDI portals, SEPA, WhatsApp / SMS / Telegram gateways.
-- **Frontend & reporting** — OWL 2 components and QWeb reports.
+- **Frontend & reporting** — OWL components and QWeb reports.
 - **Mobile** — Flutter / Dart companion apps, and standalone apps live on Google Play: [mobile.oudayet.com](https://mobile.oudayet.com).
 
 ### Free & open-source modules
